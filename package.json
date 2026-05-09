@@ -1,0 +1,27 @@
+{
+  "name": "ferreteria-pos",
+  "version": "1.0.0",
+  "description": "Sistema de gestión POS para ferretería - Inventario, ventas y reportes",
+  "author": "Jesús Dorian",
+  "license": "MIT",
+  "keywords": [
+    "pos",
+    "ferreteria",
+    "inventario",
+    "ventas",
+    "reportes",
+    "web"
+  ],
+  "main": "index.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jesusdorian999019/TIENDA-DE-ABARROTES.git"
+  },
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
